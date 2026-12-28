@@ -1,0 +1,10 @@
+# Optional dependencies — NOT needed for the offline text demo.
+# The core (main.py --demo, translator.py, latency.py) uses only the
+# Python 3.10+ standard library.
+#
+# Speech-to-text (also requires ffmpeg installed on the system,
+# and downloads Whisper model weights on first use):
+openai-whisper
+#
+# Text-to-speech (alternative: install espeak-ng via your OS package manager):
+pyttsx3
